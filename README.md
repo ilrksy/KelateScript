@@ -1,90 +1,184 @@
-# 🌶️ KelateScript (v1.1.0)
+# KelateScript
 
-**KelateScript** ialah bahasa pengaturcaraan esoteric (*esolang*) berasaskan Node.js yang mentranspilkan (*transpiles*) dialek tempatan Kelantan kepada JavaScript yang sah. Projek ini dibina untuk menyalurkan identiti budaya tempatan ke dalam dunia pengaturcaraan menerusi perbendaharaan kata unik masyarakat Kelantan.
+<p align="center">
+  <img src="assets/kelatescript-github.png" alt="KelateScript GitHub repository" width="900">
+</p>
 
-**KelateScript** is a Node.js-based esoteric programming language (*esolang*) that transpiles the Kelantanese Malay dialect into valid JavaScript. This project aims to bring local cultural identity into software engineering through the unique vocabulary of the Kelantanese language.
+<p align="center">
+  <strong>Programming language based on the Kelantanese Malay dialect.</strong><br>
+  Bahasa pengaturcaraan esoterik (esolang) yang membawa identiti bahasa Kelantan ke dalam dunia JavaScript.
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/kelatescript">
+    <img src="https://img.shields.io/npm/v/kelatescript?style=for-the-badge&logo=npm&label=npm" alt="npm version">
+  </a>
+  <a href="https://github.com/ilrksy/KelateScript">
+    <img src="https://img.shields.io/github/license/ilrksy/KelateScript?style=for-the-badge" alt="MIT License">
+  </a>
+  <img src="https://img.shields.io/badge/Node.js-based-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js based">
+  <img src="https://img.shields.io/badge/JavaScript-transpiler-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript transpiler">
+</p>
 
 ---
 
-## 📑 Isi Kandungan / Table of Contents
-- [Seni Bina Teknikal / Technical Architecture](#-seni-bina-teknikal--technical-architecture)
-- [Pemasangan / Installation](#-pemasangan--installation)
-- [Penggunaan CLI / CLI Usage](#-penggunaan-cli--cli-usage)
-- [Kamus Sintaks Lengkap / Complete Syntax Dictionary](#-kamus-sintaks-lengkap--complete-syntax-dictionary)
-- [Contoh Kod / Code Examples](#-contoh-kod--code-examples)
-- [Pengendalian Ralat / Error Handling](#-pengendalian-ralat--error-handling)
-- [Sumbangan / Contributing](#-sumbangan--contributing)
-- [Lesen / License](#-lesen--license)
+## 📖 Apa itu KelateScript?
+
+**KelateScript** ialah bahasa pengaturcaraan esoterik (*esolang*) berasaskan **Node.js** yang mentranspilkan dialek tempatan Kelantan kepada **JavaScript yang sah**.
+
+Projek ini dibina untuk menyalurkan identiti budaya tempatan ke dalam dunia pengaturcaraan menerusi perbendaharaan kata unik masyarakat Kelantan.
+
+> **KelateScript is a Node.js-based esoteric programming language (esolang) that transpiles the Kelantanese Malay dialect into valid JavaScript.**
 
 ---
 
-## 🏗️ Seni Bina Teknikal / Technical Architecture
+## ✨ Ciri-ciri
 
-KelateScript beroperasi dalam 3 peringkat pemprosesan sebelum kod dijalankan:
+- 🌶️ Sintaks berasaskan dialek Kelantan
+- 🟨 Transpilasi kepada JavaScript
+- 🟢 Berasaskan Node.js
+- 💻 CLI untuk menjalankan fail `.ks`
+- 📚 Kata kunci tempatan untuk pembolehubah, kawalan aliran, fungsi dan output
+- ⚠️ Mesej ralat khusus KelateScript
+- 📦 Boleh dipasang melalui npm
+- 📄 Lesen MIT
 
-KelateScript operates in 3 processing stages prior to execution:
+---
+
+## 🖼️ Paparan Projek
+
+### 📦 KelateScript di npm
+
+<p align="center">
+  <img src="assets/kelatescript-npm.png" alt="KelateScript on npm" width="900">
+</p>
+
+### 🐙 Repositori GitHub
+
+<p align="center">
+  <img src="assets/kelatescript-github.png" alt="KelateScript GitHub repository" width="900">
+</p>
+
+---
+
+## 🏗️ Seni Bina Teknikal
+
+KelateScript beroperasi melalui **3 peringkat pemprosesan** sebelum kod dijalankan:
 
 ```text
-[ Fail .ks / .ks File ]
-          │
-          ▼
-1. Pre-Processing Engine  ──► (Menggantikan kata kunci Kelantan kepada kata kunci JS / Replaces Kelantanese keywords with JS keywords)
-          │
-          ▼
-2. Babel Transpiler AST   ──► (Menjana & mengesahkan Abstract Syntax Tree / Generates & validates the AST)
-          │
-          ▼
-3. Runtime Execution      ──► (Melaksanakan kod JS yang terhasil secara selamat / Safely executes generated JS code)
+┌─────────────────────────┐
+│      Fail .ks            │
+│      KelateScript        │
+└────────────┬────────────┘
+             │
+             ▼
+┌─────────────────────────┐
+│  1. Pre-Processing       │
+│  Kelantanese → JS        │
+│  Keyword Replacement     │
+└────────────┬────────────┘
+             │
+             ▼
+┌─────────────────────────┐
+│  2. Babel Transpiler AST │
+│  Generate & Validate AST │
+└────────────┬────────────┘
+             │
+             ▼
+┌─────────────────────────┐
+│  3. Runtime Execution    │
+│  Execute Generated JS    │
+└─────────────────────────┘
+```
 
-🚀 Pemasangan / Installation
+### Aliran ringkas
 
-Pasang pakej secara global menggunakan npm / Install the package globally via npm:
-Bash
+**`.ks file` → Pre-Processing → Babel AST → Runtime Execution**
 
+---
+
+## 🚀 Pemasangan
+
+### Pasang melalui npm
+
+```bash
 npm install -g kelatescript@latest
+```
 
-Sahkan pemasangan dengan menyemak versi / Verify installation by checking the version:
-Bash
+### Sahkan pemasangan
 
+```bash
 kelatescript --version
+```
 
-🛠️ Penggunaan CLI / CLI Usage
-Sintaks Asas / Basic Syntax
-Bash
+Versi semasa yang didokumentasikan:
 
+```text
+1.1.0
+```
+
+---
+
+## 🛠️ Penggunaan CLI
+
+### Sintaks asas
+
+```bash
 kelatescript <laluan-fail.ks> [pilihan]
+```
 
-Pilihan CLI / CLI Flags
-Flag / Option	Penerangan (BM)	Description (EN)
-<fail.ks>	Jalankan skrip .ks	Execute a .ks script file
--h, --help	Papar menu bantuan	Display help menu
--v, --version	Papar versi semasa	Display current version
-📖 Kamus Sintaks Lengkap / Complete Syntax Dictionary
-1. Pembolehubah & Tipe Data / Variables & Data Types 
-KelateScript        JS Equivalent	        BM	                    EN
-poyok	              const	          Pembolehubah pemalar             Constant variable
-buat	               let	          Pembolehubah skop blok	  Block-scoped variable
-tukar	               var	         pembolehubah skop fungsi        Function-scoped variable
-soheh	              true	           Nilai boolean benar	      Boolean true
-kelor	              false	           Nilai boolean palsu	      Boolean false
-gebeng	              null	               Nilai kosong	                  Null value
+### Pilihan CLI
 
-2. Kawalan Aliran & Fungsi / Control Flow & Functions
-KelateScript	JS Equivalent	  BM	                 EN
-guano	               if	      Syarat utama	      Conditional if statement
-kalau_dok	              else	    Syarat alternatif    Conditional else statement
-sokmo	             while	     Gelung selagi	        While loop statement
-suai	            function   Pengisytiharan fungsi    Function declaration
-sapa	             return	   Pulangkan nilai fungsi  Return function statement
+| Flag / Option | Penerangan (BM) | Description (EN) |
+|---|---|---|
+| `<fail.ks>` | Jalankan skrip `.ks` | Execute a `.ks` script file |
+| `-h, --help` | Papar menu bantuan | Display help menu |
+| `-v, --version` | Papar versi semasa | Display current version |
 
-3. Fungsi Konsol & Input/Output / Console & I/O
-KelateScript      JS Equivalent	      BM	                   EN
-royak	         console.log	Cetak ke stdout	Print output to stdout
+### Contoh
 
-💻 Contoh Kod / Code Examples
-Contoh 1: Pengoperasian Syarat & Pembolehubah / Conditionals & Variables
-JavaScript
+```bash
+kelatescript test.ks
+```
 
+---
+
+## 📚 Kamus Sintaks
+
+### 1. Pembolehubah & Tipe Data
+
+| KelateScript | JavaScript | Bahasa Melayu | English |
+|---|---|---|---|
+| `poyok` | `const` | Pembolehubah pemalar | Constant variable |
+| `buat` | `let` | Pembolehubah skop blok | Block-scoped variable |
+| `tukar` | `var` | Pembolehubah skop fungsi | Function-scoped variable |
+| `soheh` | `true` | Nilai boolean benar | Boolean true |
+| `kelor` | `false` | Nilai boolean palsu | Boolean false |
+| `gebeng` | `null` | Nilai kosong | Null value |
+
+### 2. Kawalan Aliran & Fungsi
+
+| KelateScript | JavaScript | Bahasa Melayu | English |
+|---|---|---|---|
+| `guano` | `if` | Syarat utama | Conditional if statement |
+| `kalau_dok` | `else` | Syarat alternatif | Conditional else statement |
+| `sokmo` | `while` | Gelung selagi | While loop statement |
+| `suai` | `function` | Pengisytiharan fungsi | Function declaration |
+| `sapa` | `return` | Pulangkan nilai fungsi | Return function statement |
+
+### 3. Konsol & Input/Output
+
+| KelateScript | JavaScript | Bahasa Melayu | English |
+|---|---|---|---|
+| `royak` | `console.log` | Cetak ke stdout | Print output to stdout |
+
+---
+
+## 💻 Contoh Kod
+
+### Contoh 1 — Syarat & Pembolehubah
+
+```js
 // demo_syarat.ks
 poyok nama = "Abe We";
 buat umur = 20;
@@ -94,10 +188,11 @@ guano (umur >= 18) {
 } kalau_dok {
   royak(nama + " budak lagi, kelor!");
 }
+```
 
-Contoh 2: Fungsi & Pulangan Nilai / Functions & Return Values
-JavaScript
+### Contoh 2 — Fungsi & Pulangan Nilai
 
+```js
 // demo_fungsi.ks
 suai tambah(a, b) {
   sapa a + b;
@@ -105,10 +200,11 @@ suai tambah(a, b) {
 
 buat hasil = tambah(10, 5);
 royak("Hasil tambah: " + hasil);
+```
 
-Contoh 3: Gelung Selagi / While Loop
-JavaScript
+### Contoh 3 — Gelung Selagi
 
+```js
 // demo_gelung.ks
 buat kira = 1;
 
@@ -116,49 +212,93 @@ sokmo (kira <= 3) {
   royak("Pusingan ke: " + kira);
   kira = kira + 1;
 }
+```
 
-⚠️ Pengendalian Ralat / Error Handling
+---
 
-KelateScript v1.1.0 membekalkan mesej ralat khusus apabila berlaku kesalahan skrip atau kegagalan fail:
+## ⚠️ Pengendalian Ralat
 
-KelateScript v1.1.0 provides clear error diagnostics upon failure:
+KelateScript menyediakan mesej ralat khusus apabila berlaku kesalahan skrip atau kegagalan fail.
 
-    Fail Tak Wujud / File Not Found:
-    Plaintext
+### Fail tidak wujud
 
+```text
 ❌ Ralat: Fail 'test.ks' tak jumpa bohh!
+```
 
-Amaran Ekstensi / Extension Warning:
-Plaintext
+### Amaran ekstensi
 
+```text
 ⚠️ Amaran: Fail sebaiknya guna ekstensi .ks (contoh: main.ks)
+```
 
-Ralat Sintaks Transpiler / Syntax Error:
-Plaintext
+### Ralat sintaks transpiler
 
-    ❌ Ada masalah pada skrip KelateScript anda:
-    --> Missing semicolon. (2:10)
+```text
+❌ Ada masalah pada skrip KelateScript anda:
+--> Missing semicolon. (2:10)
+```
 
-🤝 Sumbangan / Contributing
+---
 
-Sumbangan dialek baharu, pembaikan bug, atau penambahbaikan prestasi amat dialu-alukan!
+## 📁 Struktur Projek
 
-Contributions for new vocabulary, bug fixes, and performance improvements are welcome!
+Struktur asas repositori:
 
-    Fork repositori ini / Fork the repository.
+```text
+KelateScript/
+├── bin/
+├── README.md
+├── package.json
+├── plugin.js
+└── test.ks
+```
 
-    Cipta feature branch (git checkout -b feature/SintaksBaharu).
+---
 
-    Commit perubahan anda (git commit -m 'Tambah kata kunci x').
+## 🤝 Sumbangan
 
-    Push ke branch asal (git push origin feature/SintaksBaharu).
+Sumbangan kepada projek ini amat dialu-alukan — termasuk penambahan kosa kata Kelantan, pembaikan pepijat dan penambahbaikan prestasi.
 
-    Buka Pull Request (PR).
+### Cara menyumbang
 
-📄 Lesen / License
+1. Fork repositori ini.
+2. Cipta feature branch:
 
-Diedarkan di bawah Lesen MIT. Lihat LICENSE untuk maklumat lanjut.
+```bash
+git checkout -b feature/SintaksBaharu
+```
 
-Distributed under the MIT License. See LICENSE for details.
+3. Commit perubahan:
 
-Developed with ❤️ by Aidil (ilrksy)
+```bash
+git commit -m "Tambah kata kunci baharu"
+```
+
+4. Push branch:
+
+```bash
+git push origin feature/SintaksBaharu
+```
+
+5. Buka **Pull Request (PR)**.
+
+---
+
+## 📄 Lesen
+
+KelateScript diedarkan di bawah **MIT License**.
+
+Lihat fail `LICENSE` untuk maklumat lanjut.
+
+---
+
+## 🌶️ KelateScript
+
+> **Kod boleh datang dari mana-mana. Identiti boleh datang dari tempat sendiri.**
+
+Dibangunkan dengan ❤️ oleh **Aidil (ilrksy)**.
+
+<p align="center">
+  <sub>KelateScript v1.1.0 · Node.js · JavaScript · Kelantanese Malay</sub>
+</p>
