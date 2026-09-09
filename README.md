@@ -60,24 +60,27 @@ Flag / Option	Penerangan (BM)	Description (EN)
 -h, --help	Papar menu bantuan	Display help menu
 -v, --version	Papar versi semasa	Display current version
 📖 Kamus Sintaks Lengkap / Complete Syntax Dictionary
-1. Pembolehubah & Tipe Data / Variables & Data Types
-KelateScript	JS Equivalent	BM	EN
-poyok	const	Pembolehubah pemalar	Constant variable
-buat	let	Pembolehubah skop blok	Block-scoped variable
-tukar	var	Pembolehubah skop fungsi	Function-scoped variable
-soheh	true	Nilai boolean benar	Boolean true
-kelor	false	Nilai boolean palsu	Boolean false
-gebeng	null	Nilai kosong	Null value
+1. Pembolehubah & Tipe Data / Variables & Data Types 
+KelateScript        JS Equivalent	        BM	                    EN
+poyok	              const	          Pembolehubah pemalar             Constant variable
+buat	               let	          Pembolehubah skop blok	  Block-scoped variable
+tukar	               var	         pembolehubah skop fungsi        Function-scoped variable
+soheh	              true	           Nilai boolean benar	      Boolean true
+kelor	              false	           Nilai boolean palsu	      Boolean false
+gebeng	              null	               Nilai kosong	                  Null value
+
 2. Kawalan Aliran & Fungsi / Control Flow & Functions
-KelateScript	JS Equivalent	BM	EN
-guano	if	Syarat utama	Conditional if statement
-kalau_dok	else	Syarat alternatif	Conditional else statement
-sokmo	while	Gelung selagi	While loop statement
-suai	function	Pengisytiharan fungsi	Function declaration
-sapa	return	Pulangkan nilai fungsi	Return function statement
+KelateScript	JS Equivalent	  BM	                 EN
+guano	               if	      Syarat utama	      Conditional if statement
+kalau_dok	              else	    Syarat alternatif    Conditional else statement
+sokmo	             while	     Gelung selagi	        While loop statement
+suai	            function   Pengisytiharan fungsi    Function declaration
+sapa	             return	   Pulangkan nilai fungsi  Return function statement
+
 3. Fungsi Konsol & Input/Output / Console & I/O
-KelateScript	JS Equivalent	BM	EN
-royak	console.log	Cetak ke stdout	Print output to stdout
+KelateScript      JS Equivalent	      BM	                   EN
+royak	         console.log	Cetak ke stdout	Print output to stdout
+
 💻 Contoh Kod / Code Examples
 Contoh 1: Pengoperasian Syarat & Pembolehubah / Conditionals & Variables
 JavaScript
