@@ -15,6 +15,23 @@ Tulis kod dalam loghat Kelantan. KelateScript menukar fail `.ks` kepada JavaScri
 
 </div>
 
+<!-- tour -->
+## Panduan visual
+
+[![KelateScript](./tour.png)](./sample.mp4)
+
+[Tonton video ringkas](./sample.mp4) · [Buka imej](./tour.png)
+
+Video ini menerangkan aliran penggunaan melalui ilustrasi.
+
+### Cara guna
+
+1. Pasang Node.js dan semak versi KelateScript selepas pemasangan.
+2. Simpan satu contoh daripada kamus sintaks sebagai fail test.ks.
+3. Jalankan kelatescript test.ks dan bandingkan output dengan contoh di bawah.
+
+<!-- /tour -->
+
 <details>
 <summary><strong>Kandungan</strong></summary>
 
