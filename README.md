@@ -1,6 +1,37 @@
+<div align="center">
+<a name="readme-top"></a>
+
+![KelateScript](./cover.png)
+
+<img src="./logo.svg" width="60" height="60" alt="">
+
 # KelateScript
 
 Tulis kod dalam loghat Kelantan. KelateScript menukar fail `.ks` kepada JavaScript dan menjalankannya dengan Node.js.
+
+[Pemasangan](#pemasangan)  ·  [Kamus Sintaks](#kamus-sintaks)  ·  [Contoh Kod](#contoh-kod)
+
+<kbd>Node.js</kbd> <kbd>JavaScript</kbd> <kbd>.ks</kbd>
+
+</div>
+
+<details>
+<summary><strong>Kandungan</strong></summary>
+
+- [Paparan Projek](#paparan-projek)
+- [Seni Bina Teknikal](#seni-bina-teknikal)
+- [Pemasangan](#pemasangan)
+- [Penggunaan CLI](#penggunaan-cli)
+- [Kamus Sintaks](#kamus-sintaks)
+- [Contoh Kod](#contoh-kod)
+- [Pengendalian Ralat](#pengendalian-ralat)
+- [Struktur Projek](#struktur-projek)
+- [Sumbangan](#sumbangan)
+- [Lesen](#lesen)
+
+</details>
+
+---
 
 *A small programming language that brings Kelantanese Malay into JavaScript.*
 
@@ -11,7 +42,7 @@ royak("Gomo Kelate Gomo, " + nama);
 
 `poyok` mengisytiharkan pembolehubah. `royak` memaparkan teks pada terminal.
 
-[Cuba contoh](test.ks) · [Pemasangan](#pemasangan) · [Kamus sintaks](#kamus-sintaks) · [Pakej npm](https://www.npmjs.com/package/kelatescript)
+[Cuba contoh](test.ks) · [Pakej npm](https://www.npmjs.com/package/kelatescript)
 
 ## Paparan Projek
 
@@ -259,14 +290,6 @@ KelateScript diedarkan di bawah **MIT License**.
 
 Lihat fail `LICENSE` untuk maklumat lanjut.
 
----
+Dibangunkan oleh [Aidil](https://github.com/ilrksy).
 
-## KelateScript
-
-> **Kod boleh datang dari mana-mana. Identiti boleh datang dari tempat sendiri.**
-
-Dibangunkan dengan ❤️ oleh **Aidil (ilrksy)**.
-
-<p align="center">
-  <sub>KelateScript v1.1.0 · Node.js · JavaScript · Kelantanese Malay</sub>
-</p>
+<p align="right"><a href="#readme-top">↑ Kembali ke atas</a></p>
