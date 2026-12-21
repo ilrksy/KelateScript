@@ -1,59 +1,27 @@
 # KelateScript
 
-<p align="center">
-  <img src="assets/kelatescript-github.png" alt="KelateScript GitHub repository" width="900">
-</p>
+Tulis kod dalam loghat Kelantan. KelateScript menukar fail `.ks` kepada JavaScript dan menjalankannya dengan Node.js.
 
-<p align="center">
-  <strong>Programming language based on the Kelantanese Malay dialect.</strong><br>
-  Bahasa pengaturcaraan esoterik (esolang) yang membawa identiti bahasa Kelantan ke dalam dunia JavaScript.
-</p>
+*A small programming language that brings Kelantanese Malay into JavaScript.*
 
-<p align="center">
-  <a href="https://www.npmjs.com/package/kelatescript">
-    <img src="https://img.shields.io/npm/v/kelatescript?style=for-the-badge&logo=npm&label=npm" alt="npm version">
-  </a>
-  <a href="https://github.com/ilrksy/KelateScript">
-    <img src="https://img.shields.io/github/license/ilrksy/KelateScript?style=for-the-badge" alt="MIT License">
-  </a>
-  <img src="https://img.shields.io/badge/Node.js-based-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js based">
-  <img src="https://img.shields.io/badge/JavaScript-transpiler-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript transpiler">
-</p>
+```js
+poyok nama = "Abe We";
+royak("Gomo Kelate Gomo, " + nama);
+```
 
----
+`poyok` mengisytiharkan pembolehubah. `royak` memaparkan teks pada terminal.
 
-## 📖 Apa itu KelateScript?
+[Cuba contoh](test.ks) · [Pemasangan](#pemasangan) · [Kamus sintaks](#kamus-sintaks) · [Pakej npm](https://www.npmjs.com/package/kelatescript)
 
-**KelateScript** ialah bahasa pengaturcaraan esoterik (*esolang*) berasaskan **Node.js** yang mentranspilkan dialek tempatan Kelantan kepada **JavaScript yang sah**.
+## Paparan Projek
 
-Projek ini dibina untuk menyalurkan identiti budaya tempatan ke dalam dunia pengaturcaraan menerusi perbendaharaan kata unik masyarakat Kelantan.
-
-> **KelateScript is a Node.js-based esoteric programming language (esolang) that transpiles the Kelantanese Malay dialect into valid JavaScript.**
-
----
-
-## ✨ Ciri-ciri
-
-- 🌶️ Sintaks berasaskan dialek Kelantan
-- 🟨 Transpilasi kepada JavaScript
-- 🟢 Berasaskan Node.js
-- 💻 CLI untuk menjalankan fail `.ks`
-- 📚 Kata kunci tempatan untuk pembolehubah, kawalan aliran, fungsi dan output
-- ⚠️ Mesej ralat khusus KelateScript
-- 📦 Boleh dipasang melalui npm
-- 📄 Lesen MIT
-
----
-
-## 🖼️ Paparan Projek
-
-### 📦 KelateScript di npm
+### KelateScript di npm
 
 <p align="center">
   <img src="assets/kelatescript-npm.png" alt="KelateScript on npm" width="900">
 </p>
 
-### 🐙 Repositori GitHub
+### Repositori GitHub
 
 <p align="center">
   <img src="assets/kelatescript-github.png" alt="KelateScript GitHub repository" width="900">
@@ -61,7 +29,7 @@ Projek ini dibina untuk menyalurkan identiti budaya tempatan ke dalam dunia peng
 
 ---
 
-## 🏗️ Seni Bina Teknikal
+## Seni Bina Teknikal
 
 KelateScript beroperasi melalui **3 peringkat pemprosesan** sebelum kod dijalankan:
 
@@ -97,7 +65,7 @@ KelateScript beroperasi melalui **3 peringkat pemprosesan** sebelum kod dijalank
 
 ---
 
-## 🚀 Pemasangan
+## Pemasangan
 
 ### Pasang melalui npm
 
@@ -119,7 +87,7 @@ Versi semasa yang didokumentasikan:
 
 ---
 
-## 🛠️ Penggunaan CLI
+## Penggunaan CLI
 
 ### Sintaks asas
 
@@ -143,7 +111,7 @@ kelatescript test.ks
 
 ---
 
-## 📚 Kamus Sintaks
+## Kamus Sintaks
 
 ### 1. Pembolehubah & Tipe Data
 
@@ -174,7 +142,7 @@ kelatescript test.ks
 
 ---
 
-## 💻 Contoh Kod
+## Contoh Kod
 
 ### Contoh 1 — Syarat & Pembolehubah
 
@@ -216,7 +184,7 @@ sokmo (kira <= 3) {
 
 ---
 
-## ⚠️ Pengendalian Ralat
+## Pengendalian Ralat
 
 KelateScript menyediakan mesej ralat khusus apabila berlaku kesalahan skrip atau kegagalan fail.
 
@@ -241,7 +209,7 @@ KelateScript menyediakan mesej ralat khusus apabila berlaku kesalahan skrip atau
 
 ---
 
-## 📁 Struktur Projek
+## Struktur Projek
 
 Struktur asas repositori:
 
@@ -256,7 +224,7 @@ KelateScript/
 
 ---
 
-## 🤝 Sumbangan
+## Sumbangan
 
 Sumbangan kepada projek ini amat dialu-alukan — termasuk penambahan kosa kata Kelantan, pembaikan pepijat dan penambahbaikan prestasi.
 
@@ -285,7 +253,7 @@ git push origin feature/SintaksBaharu
 
 ---
 
-## 📄 Lesen
+## Lesen
 
 KelateScript diedarkan di bawah **MIT License**.
 
@@ -293,7 +261,7 @@ Lihat fail `LICENSE` untuk maklumat lanjut.
 
 ---
 
-## 🌶️ KelateScript
+## KelateScript
 
 > **Kod boleh datang dari mana-mana. Identiti boleh datang dari tempat sendiri.**
 
